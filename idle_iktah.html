@@ -1,52 +1,332 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Grounded Games</title>
-    <link rel="stylesheet" href="stylesheet.css">
+    <title>Idle Iktah - Incremental RPG | Grounded Games</title>
+    <meta name="description" content="Play Idle Iktah, a single-player incremental RPG set in the Pacific Northwest. Train 18 skills, craft, quest, battle, and progress offline.">
+    <link rel="canonical" href="https://grounded.games/idle_iktah.html">
+
+    <meta property="og:title" content="Idle Iktah - Incremental RPG">
+    <meta property="og:description" content="Train 18 skills, gather and craft hundreds of items, battle enemies, complete quests, and progress offline in the Pacific Northwest.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://grounded.games/idle_iktah.html">
+    <meta property="og:image" content="https://grounded.games/idle_iktah_social_preview.webp">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Idle Iktah title over colorful Pacific Northwest pixel art">
+    <meta property="og:site_name" content="Grounded Games">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Idle Iktah - Incremental RPG">
+    <meta name="twitter:description" content="Train 18 skills, gather and craft hundreds of items, battle enemies, complete quests, and progress offline.">
+    <meta name="twitter:image" content="https://grounded.games/idle_iktah_social_preview.webp">
+    <meta name="twitter:image:alt" content="Idle Iktah title over colorful Pacific Northwest pixel art">
+
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="stylesheet" href="/stylesheet.css?v=20260827-10">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://grounded.games/#organization",
+          "name": "Grounded Games LLC",
+          "url": "https://grounded.games/",
+          "description": "Grounded Games LLC develops and publishes the solo-developed games Idle Iktah and Hex Words.",
+          "email": "support@grounded.games",
+          "sameAs": [
+            "https://www.youtube.com/@groundedgames",
+            "https://bsky.app/profile/grounded.games"
+          ]
+        },
+        {
+          "@type": [
+            "VideoGame",
+            "SoftwareApplication"
+          ],
+          "@id": "https://grounded.games/idle_iktah.html#game",
+          "name": "Idle Iktah",
+          "url": "https://grounded.games/idle_iktah.html",
+          "description": "Idle Iktah is a single-player incremental RPG and skilling game set in a fictionalized Pacific Northwest. Train 18 skills, gather and craft hundreds of items, fight enemies, complete quests, and progress while offline.",
+          "applicationCategory": "GameApplication",
+          "operatingSystem": [
+            "iOS",
+            "Android",
+            "Windows",
+            "macOS"
+          ],
+          "genre": [
+            "Incremental game",
+            "Role-playing game",
+            "Idle game",
+            "Simulation"
+          ],
+          "playMode": "SinglePlayer",
+          "isAccessibleForFree": true,
+          "image": "https://grounded.games/idle_iktah_social_preview.webp",
+          "screenshot": [
+            "https://grounded.games/idle_iktah_screenshot_gathering.webp",
+            "https://grounded.games/idle_iktah_screenshot_crafting.webp",
+            "https://grounded.games/idle_iktah_screenshot_combat.webp"
+          ],
+          "author": {
+            "@id": "https://grounded.games/#organization"
+          },
+          "developer": {
+            "@id": "https://grounded.games/#organization"
+          },
+          "publisher": {
+            "@id": "https://grounded.games/#organization"
+          },
+          "sameAs": [
+            "https://apps.apple.com/us/app/id1631764038",
+            "https://play.google.com/store/apps/details?id=games.grounded.idleiktah",
+            "https://store.steampowered.com/app/3298520/Idle_Iktah/",
+            "https://www.reddit.com/r/IdleIktah/",
+            "https://discord.gg/nEp3rhmPTC",
+            "https://www.youtube.com/@groundedgames",
+            "https://bsky.app/profile/grounded.games"
+          ],
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "Idle Iktah on the App Store",
+              "url": "https://apps.apple.com/us/app/id1631764038",
+              "price": "0",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock"
+            },
+            {
+              "@type": "Offer",
+              "name": "Idle Iktah on Google Play",
+              "url": "https://play.google.com/store/apps/details?id=games.grounded.idleiktah",
+              "price": "0",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock"
+            },
+            {
+              "@type": "Offer",
+              "name": "Idle Iktah on Steam",
+              "url": "https://store.steampowered.com/app/3298520/Idle_Iktah/",
+              "price": "0",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock"
+            }
+          ]
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body>
-    <header>
-        <h1>Idle Iktah</h1>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+        <div class="site-header__inner">
+            <a class="site-brand" href="/">Grounded Games</a>
+            <nav class="site-nav" aria-label="Primary navigation">
+                <a href="#gameplay">Gameplay</a>
+                <a href="#offline-progression">Offline progression</a>
+                <a href="#platforms">Platforms</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+        </div>
     </header>
 
-    <video width="600" poster="idle_iktah_poster.webp" controls>
-        <source src="idle_iktah_trailer.mp4" type="video/mp4">
-        Your browser does not support HTML video.
-    </video>
+    <main id="main-content">
+        <div class="hero">
+            <p class="eyebrow">Single-player incremental RPG</p>
+            <h1>Idle Iktah</h1>
+            <p class="lede">Idle Iktah is a single-player incremental RPG and skilling game set in a fictionalized Pacific Northwest. Train 18 skills, gather and craft hundreds of items, fight enemies, complete quests, and keep progressing while offline. Available on iOS, Android, Windows, and macOS</p>
 
-    <div class="row-notop">
-        <div class="column-notop">
-            <a href="https://apps.apple.com/us/app/id1631764038"> 
-                  <img src="apple_badge.webp" alt="Download on the App Store" width="250" height="80">
-            </a>
+            <div class="button-row" aria-label="Download Idle Iktah">
+                <a class="button" href="https://apps.apple.com/us/app/id1631764038">Download on the App Store</a>
+                <a class="button" href="https://play.google.com/store/apps/details?id=games.grounded.idleiktah">Get it on Google Play</a>
+                <a class="button" href="https://store.steampowered.com/app/3298520/Idle_Iktah/">Play on Steam</a>
+            </div>
         </div>
-        <div class="column-notop">
-            <a href="https://play.google.com/store/apps/details?id=games.grounded.idleiktah"> 
-                  <img src="google_badge.webp" alt="Download on the Play Store" width="250" height="80">
-            </a>
-        </div>
-    </div>
 
-    <h2>Train Skills, Defeat Enemies, Level Up - Idle.</h2>
-    
-    <p>Idle Iktah is an incremental game where you start from nothing and create your own path to success. Level up, complete quests, and gain powerful rewards as you dive deeper into this hand-crafted adventure.</p>
+        <section class="hero-trailer" aria-labelledby="trailer-heading">
+            <h2 id="trailer-heading">Official trailer</h2>
+            <video class="trailer" width="1920" height="1080" poster="/title_card.webp" controls preload="metadata" playsinline>
+                <source src="/idle_iktah_trailer.mp4" type="video/mp4">
+                Your browser does not support HTML video. You can <a href="/idle_iktah_trailer.mp4">download the Idle Iktah trailer</a> instead
+            </video>
+            <details class="trailer-summary">
+                <summary>Trailer summary</summary>
+                <p>The 30-second trailer moves through the Woodcutting, Crafting, Bandit Camp, and Journal interfaces. On-screen text highlights gathering resources, crafting powerful tools, idle combat, quests, and talents before the Idle Iktah title appears</p>
+            </details>
+        </section>
 
-    <div class="bottom-row">
-        <div class="bottom-column">
-            <a href="/">Home</a>
+        <section class="two-column" aria-labelledby="about-heading">
+            <div>
+                <h2 id="about-heading">What Idle Iktah is</h2>
+                <p>Idle Iktah combines the steady progress of an idle game with the choices and interconnected systems of a role-playing game. You begin with basic gathering skills and gradually open up new resources, recipes, locations, combat options, community projects, and long-term goals</p>
+                <p>The game is developed and published by Grounded Games LLC. It is free to download and designed to be played at your own pace, whether you check in briefly or spend time planning the next part of your build</p>
+            </div>
+            <div>
+                <h2>Who the game is for</h2>
+                <p>Idle Iktah is made for players who enjoy skill-focused RPG progression, collecting and crafting, long upgrade paths, and the satisfaction of returning to useful offline gains. Its pace is deliberate rather than frantic</p>
+                <p>Players who enjoy interconnected crafting systems, relaxed resource management, gradual discovery, and single-player incremental RPGs with months of progression may feel at home here</p>
+            </div>
+        </section>
+
+        <section id="gameplay" aria-labelledby="gameplay-heading">
+            <h2 id="gameplay-heading">Skills, crafting, combat, and the Pacific Northwest</h2>
+            <p class="section-intro">The game’s systems connect: gathering supplies feeds crafting, equipment supports combat, quests unlock new possibilities, and community improvements strengthen future progress</p>
+
+            <div class="feature-grid">
+                <article class="card">
+                    <h3>18 skills</h3>
+                    <p>Train gathering and production skills including Woodcutting, Mining, Fishing, Gathering, Crafting, Smithing, Cooking, Alchemy, Tracking, Tailoring, Landkeeping, and more</p>
+                </article>
+                <article class="card">
+                    <h3>Hundreds of items</h3>
+                    <p>Gather local resources, craft tools and equipment, cook food, brew potions, trade, and discover rare items across a growing web of recipes</p>
+                </article>
+                <article class="card">
+                    <h3>Idle combat</h3>
+                    <p>Prepare equipment and supplies, then take on enemies through an idle combat system where build choices and preparation matter</p>
+                </article>
+                <article class="card">
+                    <h3>A living setting</h3>
+                    <p>Local plants and animals, changing moon phases, and a real-time Oregon coast tide tracker tie game systems to its Pacific Northwest inspiration</p>
+                </article>
+                <article class="card">
+                    <h3>Quests and minigames</h3>
+                    <p>Work through more than 50 journal entries, play five or more distinct minigames, and uncover new characters, systems, and rewards</p>
+                </article>
+                <article class="card">
+                    <h3>Long-term progression</h3>
+                    <p>Achievements, community infrastructure, mentoring, rare discoveries, seasonal content, and Legacy runs provide goals beyond individual skill levels</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="offline-progression" aria-labelledby="offline-heading">
+            <h2 id="offline-heading">Offline progression and monetization</h2>
+            <p class="section-intro">Idle Iktah keeps making progress when it is closed. The free mobile version, desktop version, and Golden Sunstone Status handle background gains a little differently</p>
+
+            <div class="monetization-grid">
+                <article class="card">
+                    <h3>Free on mobile</h3>
+                    <p>Background progress accumulates at half the normal rate for up to 24 hours. When returning, players may optionally watch an ad to double those background rewards, bringing them to parity with paid players</p>
+                </article>
+                <article class="card">
+                    <h3>Free on desktop</h3>
+                    <p>The Windows and macOS versions have no ads. Background progress runs at the normal rate and is capped at 10 hours</p>
+                </article>
+                <article class="card">
+                    <h3>Golden Sunstone Status</h3>
+                    <p>Golden Sunstone Status is the optional “buy-the-game” purchase. On mobile, it removes ads and sets background progress to the normal rate. On mobile and desktop, it raises the background-progress cap to seven days</p>
+                </article>
+                <article class="card">
+                    <h3>Other purchases</h3>
+                    <p>The shop contains other optional items that can be useful, but they are not required, are not heavily promoted, and do not create hard purchase blockers in normal progression</p>
+                </article>
+            </div>
+
+            <p class="monetization-note"><strong>In short:</strong> Idle Iktah is free to play. Mobile players can reach the paid background-progress rate by watching an optional ad when they return, and Golden Sunstone Status provides an ad-free, paid-game-style experience</p>
+        </section>
+
+        <section aria-labelledby="screenshots-heading">
+            <h2 id="screenshots-heading">Idle Iktah gameplay</h2>
+            <div class="gallery">
+                <figure>
+                    <img src="/idle_iktah_screenshot_gathering.webp?v=20260827" width="960" height="540" loading="lazy" alt="Idle Iktah Woodcutting screen gathering oak in a forest landscape">
+                    <figcaption>Gather resources and train skills, starting with activities such as Woodcutting</figcaption>
+                </figure>
+                <figure>
+                    <img src="/idle_iktah_screenshot_crafting.webp?v=20260827" width="960" height="540" loading="lazy" alt="Idle Iktah Crafting screen making tools from gathered resources">
+                    <figcaption>Turn gathered materials into tools, equipment, food, potions, and other useful items</figcaption>
+                </figure>
+                <figure>
+                    <img src="/idle_iktah_screenshot_combat.webp?v=20260827" width="960" height="540" loading="lazy" alt="Idle Iktah combat screen fighting a Shadow Thief at the Bandit Camp">
+                    <figcaption>Prepare a build and take on enemies through the game’s idle combat system</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="platforms" aria-labelledby="platforms-heading">
+            <h2 id="platforms-heading">Supported platforms</h2>
+            <table class="platform-table">
+                <tbody>
+                    <tr>
+                        <th scope="row">iOS and iPadOS</th>
+                        <td><a href="https://apps.apple.com/us/app/id1631764038">Download Idle Iktah on the App Store</a></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Android</th>
+                        <td><a href="https://play.google.com/store/apps/details?id=games.grounded.idleiktah">Download Idle Iktah on Google Play</a></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Windows</th>
+                        <td><a href="https://store.steampowered.com/app/3298520/Idle_Iktah/">Play Idle Iktah on Steam</a></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">macOS</th>
+                        <td><a href="https://store.steampowered.com/app/3298520/Idle_Iktah/">Play Idle Iktah on Steam</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="faq" aria-labelledby="faq-heading">
+            <h2 id="faq-heading">Frequently asked questions</h2>
+            <div class="faq">
+                <details>
+                    <summary>What kind of game is Idle Iktah?</summary>
+                    <p>Idle Iktah is a single-player incremental RPG and skilling game. It combines gathering, crafting, combat, quests, and long-term idle progression</p>
+                </details>
+                <details>
+                    <summary>Does Idle Iktah progress while offline?</summary>
+                    <p>Yes. The game calculates background progress after it has been closed. The time limit and rate depend on the platform and whether Golden Sunstone Status is active, as explained above</p>
+                </details>
+                <details>
+                    <summary>Is Idle Iktah free?</summary>
+                    <p>Yes. Idle Iktah is free to download on iOS, Android, Windows, and macOS. Golden Sunstone Status is an optional purchase for a paid-game-style experience, and other purchases are optional</p>
+                </details>
+                <details>
+                    <summary>Does Idle Iktah have ads?</summary>
+                    <p>The desktop versions have no ads. On mobile, free players may choose to watch an ad when returning in order to double their background rewards. Golden Sunstone Status removes mobile ads</p>
+                </details>
+                <details>
+                    <summary>Is Idle Iktah multiplayer?</summary>
+                    <p>No. Idle Iktah is a single-player game, so progression does not depend on joining a group or competing against other players</p>
+                </details>
+                <details>
+                    <summary>Who makes Idle Iktah?</summary>
+                    <p>Idle Iktah is developed and published by Grounded Games LLC</p>
+                </details>
+            </div>
+        </section>
+
+        <section aria-labelledby="community-heading">
+            <h2 id="community-heading">Community, support, and official links</h2>
+            <p class="section-intro">Follow development, ask questions, report an issue, or meet other players through the official destinations below</p>
+            <div class="official-links">
+                <a class="button button--secondary" href="https://www.reddit.com/r/IdleIktah/">Idle Iktah on Reddit</a>
+                <a class="button button--secondary" href="https://discord.gg/nEp3rhmPTC">Join the official Discord</a>
+                <a class="button button--secondary" href="https://www.youtube.com/@groundedgames">Grounded Games on YouTube</a>
+                <a class="button button--secondary" href="https://bsky.app/profile/grounded.games">Grounded Games on Bluesky</a>
+                <a class="button button--secondary" href="mailto:support@grounded.games">Email support</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-footer__inner">
+            <p>Idle Iktah is developed and published by Grounded Games LLC</p>
+            <nav class="footer-links" aria-label="Footer navigation">
+                <a href="/">Grounded Games</a>
+                <a href="/privacy_policy.html">Privacy Policy</a>
+                <a href="/terms_of_service.html">Terms of Service</a>
+            </nav>
         </div>
-        <div class="bottom-column">
-            <a href="/privacy_policy.html">Privacy Policy</a>
-        </div>
-        <div class="bottom-column">
-            <a href="/terms_of_service.html">Terms of Service</a>
-        </div>
-        <div class="bottom-column">
-            <a href="mailTo:support@grounded.games">Contact Us</a>
-        </div>
-    </div>
+    </footer>
 </body>
 </html>

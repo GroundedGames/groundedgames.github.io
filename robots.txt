@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://grounded.games/sitemap.xml
